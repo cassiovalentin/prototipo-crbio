@@ -1,0 +1,43 @@
+:root {
+  --paper: #f7f1e8;
+  --ink: #1b1a17;
+  --muted: #5f5b53;
+  --accent: #b85c38;
+  --accent-strong: #8f3e1f;
+  --card: rgba(255, 252, 246, 0.82);
+  --line: rgba(27, 26, 23, 0.1);
+  --shadow: 0 24px 60px rgba(48, 34, 20, 0.14);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at top left, rgba(184, 92, 56, 0.25), transparent 28%),
+    radial-gradient(circle at right center, rgba(52, 93, 78, 0.18), transparent 25%),
+    linear-gradient(180deg, #efe2ce 0%, var(--paper) 45%, #f4ede2 100%);
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
